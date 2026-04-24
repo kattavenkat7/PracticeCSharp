@@ -1,0 +1,14 @@
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/bin/Debug/net10.0/Practice.Service.deps.json
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/bin/Debug/net10.0/Practice.Service.runtimeconfig.json
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/bin/Debug/net10.0/Practice.Service.dll
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/bin/Debug/net10.0/Practice.Service.pdb
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.csproj.AssemblyReference.cache
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.GeneratedMSBuildEditorConfig.editorconfig
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.AssemblyInfoInputs.cache
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.AssemblyInfo.cs
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.csproj.CoreCompileInputs.cache
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.dll
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/refint/Practice.Service.dll
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.pdb
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/Practice.Service.genruntimeconfig.cache
+/Users/venkatkatta/Documents/Git/PracticeCSharp/Practice.Service/obj/Debug/net10.0/ref/Practice.Service.dll
